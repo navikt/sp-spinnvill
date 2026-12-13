@@ -2,7 +2,7 @@
 exposed = "1.6.1"
 flyway = "13.13.0"
 sykepengerGradlePlugins = "20261213.0949"
-tbdLibs = "20261210.0930"
+tbdLibs = "20261213.0952"
 testcontainers = "2.0.5"
 
 [libraries]
