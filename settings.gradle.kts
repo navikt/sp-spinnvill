@@ -1,10 +1,10 @@
-rootProject.name = "helse-spinnvill"
+rootProject.name = "sp-spinnvill-parent"
 include(
-    "spinnvill-app",
+    "opprydding-dev",
+    "sp-spinnvill",
     "spinnvill-avviksvurdering",
     "spinnvill-db",
     "spinnvill-felles",
-    "spinnvill-opprydding-dev",
 )
 
 // Sett opp repositories basert på om vi kjører i CI eller ikke

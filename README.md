@@ -1,5 +1,5 @@
 # Spinnvill
-[![Bygg og deploy Spinnvill](https://github.com/navikt/helse-spinnvill/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/helse-spinnvill/actions/workflows/main.yml)
+[![Bygg og deploy Spinnvill](https://github.com/navikt/sp-spinnvill/actions/workflows/main-spinnvill.yml/badge.svg)](https://github.com/navikt/sp-spinnvill/actions/workflows/main-spinnvill.yml)
 
 Vurderer avviket mellom inntekten sykepengene beregnes ut fra, og inntekten som er rapportert til a-ordningen (folketrygdloven § 8-30 andre ledd).
 
@@ -21,11 +21,13 @@ Vurderer avviket mellom inntekten sykepengene beregnes ut fra, og inntekten som 
 
 | Modul | Hva den gjør |
 |---|---|
-| `spinnvill-app` | Selve appen. Lytter på rapiden og publiserer svarene. |
+| `sp-spinnvill` | Selve appen. Lytter på rapiden og publiserer svarene. |
 | `spinnvill-avviksvurdering` | Domenelogikken for avviksvurderingen. |
 | `spinnvill-db` | Databasen der vurderingene og behovene lagres. |
 | `spinnvill-felles` | Felles domenetyper. |
-| `spinnvill-opprydding-dev` | Egen app som sletter personer fra databasen i dev. |
+| `opprydding-dev` | Egen app som sletter personer fra databasen i dev. |
+
+Imagene heter `sp-spinnvill` og `sp-spinnvill-opprydding-dev` etter repoet. Nais-applikasjonene heter av historiske grunner `spinnvill` og `spinnvill-opprydding-dev`, og ikke `sp-spinnvill` og `sp-spinnvill-opprydding-dev`.
 
 ## Avviksvurdering
 ### Beslutningstre for avviksvurdering
