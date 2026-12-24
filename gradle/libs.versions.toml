@@ -21,9 +21,9 @@ jackson-kotlin = { group = "tools.jackson.module", name = "jackson-module-kotlin
 
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 
-logback-classic = "ch.qos.logback:logback-classic:1.6.8"
+logback-classic = "ch.qos.logback:logback-classic:1.6.9"
 logback-logstashEncoder = "net.logstash.logback:logstash-logback-encoder:9.0"
-micrometer-prometheus = "io.micrometer:micrometer-registry-prometheus:1.18.0"
+micrometer-prometheus = "io.micrometer:micrometer-registry-prometheus:1.18.1"
 postgresJdbcDriver = "org.postgresql:postgresql:42.7.15"
 postgresSocketFactory = "com.google.cloud.sql:postgres-socket-factory:1.31.3"
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026120808331796715208"
